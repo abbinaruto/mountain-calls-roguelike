@@ -1,0 +1,51 @@
+/* style.css — a readable ASCII pass: big monospace glyphs, region
+   tints, danger in red, and a panel that carries quest/clue/gear. */
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: #10131c; color: #d8dee9;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+main {
+  display: flex; gap: 14px; align-items: flex-start;
+  padding: 12px 14px; max-width: 1280px; margin: 0 auto;
+}
+#map {
+  margin: 0; padding: 10px 12px; background: #161b28;
+  border: 1px solid #33415e; border-radius: 8px;
+  font-family: 'DejaVu Sans Mono', Consolas, monospace;
+  font-size: 15px; line-height: 1.18; letter-spacing: 1px;
+  white-space: pre; user-select: none;
+}
+#panel { flex: 1; min-width: 300px; font-size: 14.5px; line-height: 1.45; }
+#panel h1 { font-size: 21px; letter-spacing: 2px; margin: 2px 0 2px; color: #f2d492; }
+#panel p { margin: 6px 0; }
+.sub { color: #93a4c3; margin-top: 0; }
+.region { font-weight: bold; color: #a8d8a8; }
+.changed { color: #ff9d7a; }
+.stats { background: #1c2334; border: 1px solid #33415e; border-radius: 6px; padding: 6px 9px; }
+.intents { background: #241d2b; border: 1px solid #5e3350; border-radius: 6px; padding: 7px 10px; margin: 8px 0; }
+.log { background: #141a26; border-left: 3px solid #f2d492; padding: 6px 10px; min-height: 92px; }
+.log div:last-child { color: #ffe9b0; }
+.keys { color: #93a4c3; font-size: 13px; }
+.credits { color: #6f7f9f; font-size: 12.5px; font-style: italic; }
+.hero { color: #ffe14d; font-weight: bold; }
+.rock { color: #5b6b8c; } .pine { color: #4f9d5d; } .floor { color: #7d8aa5; }
+.floor.alt { color: #93a4c3; } .scree { color: #a08b6d; } .ice { color: #9fd8ef; }
+.thorn { color: #c65b8f; } .peak { color: #e8eef7; } .exit { color: #7df0a0; font-weight: bold; }
+.clue { color: #f2d492; font-weight: bold; } .relic { color: #ffd700; font-weight: bold; }
+.shrine { color: #c792ea; font-weight: bold; } .dark { color: #10131c; }
+.item { color: #ffb86b; font-weight: bold; }
+.foe { font-weight: bold; }
+.wolf { color: #ff8a7a; } .archer { color: #ff5b8f; } .brute { color: #ff4d4d; }
+.wraith { color: #b39ddb; } .beast { color: #ff2222; }
+.danger { background: #5e1a1a; border-radius: 2px; }
+#overlay {
+  position: fixed; inset: 0; display: none; align-items: center; justify-content: center;
+  background: rgba(8, 10, 16, 0.72);
+}
+#overlay .card {
+  background: #1c2334; border: 2px solid #f2d492; border-radius: 10px;
+  padding: 26px 38px; text-align: center; max-width: 560px; font-size: 16px;
+}
+#overlay h2 { color: #f2d492; letter-spacing: 2px; margin-top: 0; }
+#status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
